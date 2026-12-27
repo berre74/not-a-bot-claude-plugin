@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "not-a-bot": {
+      "type": "http",
+      "url": "https://mcp.not-a-bot.ai/mcp"
+    }
+  }
+}

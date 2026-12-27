@@ -1,0 +1,15 @@
+{
+  "name": "not-a-bot",
+  "displayName": "not-a-bot.ai",
+  "version": "1.0.0",
+  "description": "Set up, improve and review the AI agent on your website with not-a-bot.ai: fill its knowledge from your site, test it as a visitor, put it on your pages, and read its leads and results.",
+  "author": {
+    "name": "not-a-bot.ai",
+    "email": "hello@not-a-bot.ai",
+    "url": "https://www.not-a-bot.ai"
+  },
+  "homepage": "https://www.not-a-bot.ai/integrations/claude/",
+  "repository": "https://github.com/berre74/not-a-bot-claude-plugin",
+  "license": "MIT",
+  "keywords": ["ai-agent", "website-chat", "customer-service", "lead-generation", "knowledge-base", "whatsapp"]
+}
