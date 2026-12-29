@@ -26,7 +26,13 @@ Say **"Set up an AI agent for my site"** and Claude takes it from there.
 
 ## Install and connect
 
-1. Add the plugin from Claude's directory, or in Claude Code from this repository.
+1. Add the plugin. In Claude Code, version 2.1.275 or later:
+
+   ```
+   /plugin install not-a-bot --marketplace berre74/not-a-bot-claude-plugin
+   ```
+
+   In Claude on the web or in the desktop app, add it from Claude's directory once it is listed there. Until then, add the connector by its address: Customize, Connectors, add a custom connector, `https://mcp.not-a-bot.ai/mcp`.
 2. The first time Claude uses a not-a-bot.ai tool, it sends you to not-a-bot.ai. Sign in with your portal account.
 3. Choose **live or test agents**, tick the agents Claude may use, and tick what it may do. With **Create new agents** ticked, Claude can build an agent for you, and you can connect before you have one. Permissions that show your visitors' personal data (conversations and leads) are not ticked for you: tick them only if you want Claude to read those.
 4. Choose **Allow**. You are back in Claude.

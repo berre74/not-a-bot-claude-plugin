@@ -19,6 +19,12 @@ These stay with the person, in the portal (portal.not-a-bot.ai). Never say you d
 - Choose a plan, enter billing details and go live.
 - Paste the website code on their site, or install the WordPress plugin.
 
+## Work with the tools, not in a browser
+
+Everything you do here goes through the not-a-bot.ai tools of this connection. Do not open the portal in a browser to create, fill or test an agent: it is slower, it acts in the person's own signed-in session, and it skips the permissions they chose when connecting. If a tool you need is missing, say which permission is missing and how to add it (step 1 and step 2), then wait. Use a browser for the portal only when the person asks for that.
+
+Reading the person's public website is different: use your web tools for that.
+
 ## Step 1. Find out where they stand
 
 Call `list_agents` first. Then:
@@ -42,7 +48,7 @@ Call `list_agents` first. Then:
 3. Offer a name for the agent: "Shall I call it Vera, or do you prefer another first name?"
 4. Call `create_agent` with `website` (or `description`), `assistantName`, and `language` when the site is not in English (the language of the welcome message). Call it once. If it takes long, wait: do not call it again.
 5. If it is refused:
-   - `create_agent` is missing: "Create new agents" was not ticked. They connect again and tick it.
+   - `create_agent` is missing: "Create new agents" was not ticked, or the connection was made before that permission existed. They disconnect not-a-bot.ai in Claude, connect again and tick it. Stop here until they have: do not create the agent another way.
    - `test_agent_needs_test_key`: they connected for live agents, and their new agents start in test mode. They connect again and choose test agents.
    - `live_agent_needs_live_key`: their organisation has billing details, so a new agent goes live. Confirm they want a paid agent, then they connect again and choose live agents.
    - `rate_limited`: the organisation built its agents for now. Say when they can try again (the answer says). Do not retry in a loop.

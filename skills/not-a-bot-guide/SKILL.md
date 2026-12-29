@@ -39,6 +39,8 @@ The first agent is free for 14 days. Prices can change: www.not-a-bot.ai/pricing
 - To change agents or permissions: disconnect in the portal (Developers, Connected apps) and connect again.
 - Disconnecting stops access at once.
 
+- A connection keeps the permissions it was made with. One from before 27 December 2026 cannot create agents: connect again and tick "Create new agents".
+
 ## What Claude can and cannot do
 
 **Can**: create a new agent from a website or a short description; list agents and read their profile; talk to an agent as a visitor; read and replace knowledge sections; list, upload and delete documents; check and replace the product file; read the business figures; read conversations and leads when allowed.
