@@ -1,16 +1,17 @@
 {
-  "name": "basok-front-office",
+  "name": "not-a-bot-front-office",
   "displayName": "AI Front Office by not-a-bot.ai",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Set up, improve and review the AI agent on your website with not-a-bot.ai: fill its knowledge from your site, test it as a visitor, put it on your pages, and read its leads and results.",
   "author": {
-    "name": "BASOK bv",
+    "name": "not-a-bot.ai, Belgium",
     "email": "hello@not-a-bot.ai",
     "url": "https://www.not-a-bot.ai"
   },
   "homepage": "https://www.not-a-bot.ai/integrations/claude/",
   "repository": "https://github.com/berre74/not-a-bot-claude-plugin",
   "privacyPolicyUrl": "https://www.not-a-bot.ai/privacy/",
+  "supportUrl": "https://www.not-a-bot.ai/contact/",
   "license": "MIT",
   "keywords": ["ai-agent", "website-chat", "customer-service", "lead-generation", "knowledge-base", "whatsapp"]
 }

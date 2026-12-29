@@ -29,7 +29,7 @@ Say **"Set up an AI agent for my site"** and Claude takes it from there.
 1. Add the plugin. In Claude Code, version 2.1.275 or later:
 
    ```
-   /plugin install basok-front-office --marketplace berre74/not-a-bot-claude-plugin
+   /plugin install not-a-bot-front-office --marketplace berre74/not-a-bot-claude-plugin
    ```
 
    In Claude on the web or in the desktop app, add it from Claude's directory once it is listed there. Until then, add the connector by its address: Customize, Connectors, add a custom connector, `https://mcp.not-a-bot.ai/mcp`.
