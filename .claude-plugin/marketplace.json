@@ -7,7 +7,7 @@
   "description": "The not-a-bot.ai plugin for Claude.",
   "plugins": [
     {
-      "name": "not-a-bot",
+      "name": "basok-front-office",
       "source": "./",
       "description": "Set up, improve and review the AI agent on your website with not-a-bot.ai."
     }
