@@ -57,6 +57,6 @@ Lead with the verdict in one sentence: ready, ready with small fixes, or not rea
 - A missing or wrong fact: the knowledge sections or a document. Offer to fix it now with the `improve-agent-knowledge` skill.
 - The greeting or the starter buttons: the portal, Manage, Settings, Greeting & buttons.
 - Tone, length, rules, forms: the portal, Manage, Settings.
-- An action that did not happen (no lead email): the portal, Agent settings, Notifications, or the "Needs your attention" strip on the agent's card.
+- An action that did not happen (no lead email): `get_agent_readiness` says whether an address for leads is set; the `set-up-agent` skill, last step, sets it. Otherwise the "Needs your attention" strip on the agent's card.
 
 Do not paste whole answers into the report unless asked. Quote the sentence that matters.

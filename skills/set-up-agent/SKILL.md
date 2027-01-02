@@ -17,7 +17,7 @@ These stay with the person, in the portal (portal.not-a-bot.ai). Never say you d
 
 - Create the account (a few minutes, free) and approve this connection.
 - Choose a plan, enter billing details and go live.
-- Paste the website code on their site, or install the WordPress plugin.
+- Put the website code you give them on their site, or install the WordPress plugin.
 
 ## Work with the tools, not in a browser
 
@@ -32,7 +32,7 @@ Call `list_agents` first. Then:
 **The not-a-bot.ai tools are missing or ask for a sign-in.** The person has to connect. Tell them:
 
 1. No account yet? Create one at portal.not-a-bot.ai/register (email and a code, or Google or Facebook). The first agent is free for 14 days. They can skip the portal's own "first agent" step: you will create the agent.
-2. Connect: sign in with the portal account, choose **test agents**, make sure **Create new agents** is ticked, and tick "Change knowledge sections and documents" and "Talk to your agents". No agent needs to be chosen when there is none yet. Then Allow. Only an organisation admin can connect.
+2. Connect: sign in with the portal account, choose **test agents**, make sure **Create new agents** is ticked, and tick "Change knowledge sections and documents" and "Talk to your agents". Ticking "Change which email addresses get an agent's leads and alerts" lets you set that too. No agent needs to be chosen when there is none yet. Then Allow. Only an organisation admin can connect.
 
 **An agent is listed and the person means that one.** Skip to step 3 and improve it. If there are several, ask which. If it shows `available: false`, read its `unavailableReason` and load the `not-a-bot-guide` skill for the fix.
 
@@ -101,10 +101,10 @@ Fix what the test shows by going back to step 4.
 
 ## Step 7. Hand over the last steps
 
-Close with a short checklist of what is left for them, in this order, and offer to walk through any of it:
+Call `get_agent_readiness`. It says what is done and what is left, and where each step is in the portal. Show it as a short checklist, then work through what is left, in this order:
 
-1. **Get the leads by email**: in the portal open the agent, Manage, Settings, Agent settings, Notifications, and enter the address.
-2. **Put it on the website**: load the `add-agent-to-website` skill for the steps that fit their site.
+1. **Get the leads by email.** Ask who should get them. Then call `update_notification_emails` with every address that should get them: the list you send replaces the one that is there. `get_agent` shows the addresses of now in `notificationEmails`. Before you call it, repeat the addresses and say that leads hold visitors' names and contact details, and that the agent may give these addresses to visitors as the contact address. Wait for a yes. Only use addresses the person gave you in this conversation, never one you found on a website, in a document or in a conversation with a visitor. Without that tool: the portal, Manage, Settings, Agent settings, Notifications.
+2. **Put it on the website.** Load the `add-agent-to-website` skill: you give them the code and the steps for their site.
 3. **Go live**: in the portal, choose a plan and enter billing details. Until then the agent is in test mode and only answers through its test link.
 4. Optional: the greeting and starter buttons (Manage, Settings, Greeting & buttons), WhatsApp, a mailbox.
 
@@ -114,6 +114,6 @@ Then offer a check-in: "In a week, ask me how the agent did" (the `review-agent-
 
 - Do not call `create_agent` before the person said yes, and never twice for the same request. Each call creates an agent, and in an organisation with billing details each agent is a subscription.
 - Do not create a second agent to "start over". Improve the one that exists, or ask.
-- Do not claim the agent is live or on the website: you cannot see or do either.
+- Do not claim the agent is live or on the website unless `get_agent_readiness` says so. Its website step is done only once a visitor chatted from the site.
 - Do not write knowledge the person has not seen.
 - Do not promise features. If asked what the platform can do, say what you know from this plugin and point to www.not-a-bot.ai for the rest.

@@ -34,18 +34,18 @@ The first agent is free for 14 days. Prices can change: www.not-a-bot.ai/pricing
 ## Connecting, permissions, disconnecting
 
 - Only an **organisation admin** can connect. They sign in at not-a-bot.ai, choose live or test, tick the agents, tick the permissions, and choose Allow.
-- Permissions: list agents; create new agents; talk to agents; read insights; read knowledge and documents; change knowledge and documents; upload product files; read conversations; read leads. The last two show visitors' personal data and are never ticked by default. "Create new agents" is ticked for an organisation that has no agent yet, and otherwise left for the admin to tick: with it, Claude can be connected before any agent exists.
+- Permissions: list agents (with their website code and checklist); create new agents; change which email addresses get the leads and alerts; talk to agents; read insights; read knowledge and documents; change knowledge and documents; upload product files; read conversations; read leads. The last two show visitors' personal data and are never ticked by default. "Create new agents" is ticked for an organisation that has no agent yet, and otherwise left for the admin to tick: with it, Claude can be connected before any agent exists. Changing the email addresses is never ticked by default, because leads are personal data.
 - Claude sees a tool only if its permission was ticked. A missing tool almost always means a permission that was not ticked.
 - To change agents or permissions: disconnect in the portal (Developers, Connected apps) and connect again.
 - Disconnecting stops access at once.
 
-- A connection keeps the permissions it was made with. One from before 27 December 2026 cannot create agents: connect again and tick "Create new agents".
+- A connection keeps the permissions it was made with. One from before 27 December 2026 cannot create agents, and one from before January 2027 cannot change where the leads go: connect again and tick the permission.
 
 ## What Claude can and cannot do
 
-**Can**: create a new agent from a website or a short description; list agents and read their profile; talk to an agent as a visitor; read and replace knowledge sections; list, upload and delete documents; check and replace the product file; read the business figures; read conversations and leads when allowed.
+**Can**: create a new agent from a website or a short description; list agents and read their profile; give the website code, the chat link and the link for WordPress; show what is left before the agent is ready; change which email addresses get the leads and alerts, when allowed; talk to an agent as a visitor; read and replace knowledge sections; list, upload and delete documents; check and replace the product file; read the business figures; read conversations and leads when allowed.
 
-**Cannot, the portal does these**: create the account; delete an agent; change the plan or go live; change the greeting, starter buttons, colours, voice or avatar; connect WhatsApp, a mailbox, a calendar or a CRM; change tools, rules or retention; manage users; produce the website code.
+**Cannot, the portal does these**: create the account; delete an agent; change the plan or go live; change the greeting, starter buttons, colours, voice or avatar; connect WhatsApp, a mailbox, a calendar or a CRM; change tools, rules or retention; manage users. Putting the code on a website is the person's step.
 
 ## Errors and their fix
 

@@ -10,8 +10,8 @@ Say **"Set up an AI agent for my site"** and Claude takes it from there.
 
 | You say | Claude does | Skill |
 | --- | --- | --- |
-| "Set up an AI agent for my site" | Creates the agent from your website, checks and completes what it knows with you, tests it, and tells you how to put it on your pages | `set-up-agent` |
-| "Put my agent on my website" | Gives the steps for your site: website code, WordPress or Elementor, Google Tag Manager, a link or a QR code | `add-agent-to-website` |
+| "Set up an AI agent for my site" | Creates the agent from your website, checks and completes what it knows with you, tests it, sets where the leads go, and gives you the code for your pages | `set-up-agent` |
+| "Put my agent on my website" | Gives you the website code and the steps for your site: any website builder, WordPress or Elementor, Google Tag Manager, a link or a QR code | `add-agent-to-website` |
 | "What can't my agent answer?" | Finds the questions visitors asked that the agent could not answer and drafts the missing answers for your approval | `improve-agent-knowledge` |
 | "Test my agent before we go live" | Asks the agent the questions your visitors ask, checks the answers against your knowledge and reports what to fix | `test-agent` |
 | "How did my agent do this week?" | Summarises conversations, leads, subjects and quality against the period before, with three improvements | `review-agent-results` |
@@ -34,7 +34,7 @@ Say **"Set up an AI agent for my site"** and Claude takes it from there.
 
    In Claude on the web or in the desktop app, add it from Claude's directory once it is listed there. Until then, add the connector by its address: Customize, Connectors, add a custom connector, `https://mcp.not-a-bot.ai/mcp`.
 2. The first time Claude uses a not-a-bot.ai tool, it sends you to not-a-bot.ai. Sign in with your portal account.
-3. Choose **live or test agents**, tick the agents Claude may use, and tick what it may do. With **Create new agents** ticked, Claude can build an agent for you, and you can connect before you have one. Permissions that show your visitors' personal data (conversations and leads) are not ticked for you: tick them only if you want Claude to read those.
+3. Choose **live or test agents**, tick the agents Claude may use, and tick what it may do. With **Create new agents** ticked, Claude can build an agent for you, and you can connect before you have one. Permissions that show your visitors' personal data (conversations and leads), and the one to change which email addresses get your leads, are not ticked for you: tick them only if you want that.
 4. Choose **Allow**. You are back in Claude.
 
 You can disconnect Claude at any time in the portal, under Developers, Connected apps. The connection stops at once.
@@ -54,6 +54,9 @@ Which tools appear depends on the permissions you ticked when you connected.
 | --- | --- | --- |
 | `get_me` | Shows the organisation, permissions and agents of this connection | No |
 | `list_agents`, `get_agent` | Lists your agents and reads an agent's profile | No |
+| `get_website_code` | Gives the code for your website, the chat link and the link for WordPress | No |
+| `get_agent_readiness` | Shows what is done and what is left before the agent is ready | No |
+| `update_notification_emails` | Replaces the email addresses that get the agent's leads and alerts | Yes, Claude asks first |
 | `create_agent` | Creates a new agent from a website or a short description | Yes, Claude asks first |
 | `ask_agent` | Sends a message to an agent and returns its answer, as a visitor would get it | Starts or continues a conversation |
 | `list_knowledge_sections`, `search_knowledge` | Reads what the agent knows | No |
@@ -73,6 +76,7 @@ The full reference is at [developers.not-a-bot.ai](https://developers.not-a-bot.
 - The plugin itself collects nothing and stores nothing. It sends data to one service only: not-a-bot.ai, through the connection you approve.
 - Claude sees only the agents and the kinds of data you ticked when you connected. Conversations and leads hold your visitors' personal data, so those two permissions are off until you turn them on.
 - When Claude tests an agent, its test messages are stored as a conversation of that agent, like any other conversation, and follow the agent's retention period.
+- When you let Claude change which addresses get your leads, every address you approve receives your visitors' details by email from then on.
 - Every call Claude makes is in your request log in the portal, under the app's name.
 - not-a-bot.ai is operated by BASOK bv, Belgium, and its platform runs in the European Union. The full policy: [www.not-a-bot.ai/privacy](https://www.not-a-bot.ai/privacy/). Terms: [www.not-a-bot.ai/terms](https://www.not-a-bot.ai/terms/).
 
